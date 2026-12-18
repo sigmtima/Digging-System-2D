@@ -1,0 +1,56 @@
+# ======================= #
+# Служебные папки Unity   #
+# ======================= #
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Папки сборок и бэкапов IL2CPP из твоего корня
+/.utmp/
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*_BurstDebugInformation_DoNotShip/
+/Anchorborn (If the Anchor falls, you fall)*/
+
+# ======================= #
+# Файлы IDE (Rider / VS)  #
+# ======================= #
+/.idea/
+/.vs/
+/.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ======================= #
+# Временные файлы и ОС    #
+# ======================= #
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+.DS_Store
+Thumbs.db

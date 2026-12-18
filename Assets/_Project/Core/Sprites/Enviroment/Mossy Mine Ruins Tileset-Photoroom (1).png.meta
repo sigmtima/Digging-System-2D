@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 73273905de8b70e4e8a9f1d11061db98
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3558327418414183611
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_0
+  - first:
+      213: -6607153194100185543
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_1
+  - first:
+      213: -8203139674499574608
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_2
+  - first:
+      213: 9123281640065920996
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_3
+  - first:
+      213: 6518120793838209305
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_4
+  - first:
+      213: 6257501402374710850
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_5
+  - first:
+      213: 2940119169373789877
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_6
+  - first:
+      213: 6568520635478916534
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_7
+  - first:
+      213: -7835512251520047704
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_8
+  - first:
+      213: 4039251647203847854
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_9
+  - first:
+      213: -7798453436181264438
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_10
+  - first:
+      213: -7166573954831459307
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_11
+  - first:
+      213: 1830937837307036931
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_12
+  - first:
+      213: 503406293663323824
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_13
+  - first:
+      213: 672576120549643178
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_14
+  - first:
+      213: -2230716234021871693
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_15
+  - first:
+      213: -2668029770297843511
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_16
+  - first:
+      213: 8739328628116155449
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_17
+  - first:
+      213: 8955869483456325648
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_18
+  - first:
+      213: 9176929310089530743
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_19
+  - first:
+      213: 3114742315373512020
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_20
+  - first:
+      213: 1431082153932328217
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_21
+  - first:
+      213: -2168910682156677046
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_22
+  - first:
+      213: 8874981073495375298
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_23
+  - first:
+      213: -4543818745981707169
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_24
+  - first:
+      213: -7784503304327430493
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_25
+  - first:
+      213: 5037694864911628917
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_26
+  - first:
+      213: 1022284381743731880
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_27
+  - first:
+      213: 593015603081596087
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_28
+  - first:
+      213: -7020971771682098105
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_29
+  - first:
+      213: -3863732476179603655
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_30
+  - first:
+      213: -6103085786776503613
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_31
+  - first:
+      213: -8844194096536987842
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_32
+  - first:
+      213: 3451643772390839275
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_33
+  - first:
+      213: -8247749144214497010
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_34
+  - first:
+      213: -6209068195943240204
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_35
+  - first:
+      213: -1701279393644699835
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_36
+  - first:
+      213: -6866256372209776989
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_37
+  - first:
+      213: -7554573747337438539
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_38
+  - first:
+      213: -6728637584139742969
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_39
+  - first:
+      213: -5274181395184779156
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_40
+  - first:
+      213: 3301049440145769189
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_41
+  - first:
+      213: 1470840342600672825
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_42
+  - first:
+      213: 3047694080444562692
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_43
+  - first:
+      213: 6446438075764797828
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_44
+  - first:
+      213: -8174009535764961643
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_45
+  - first:
+      213: -7307570569669788599
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_46
+  - first:
+      213: -8589266835250412106
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_47
+  - first:
+      213: -8943719061130188
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_48
+  - first:
+      213: 5625109296382761600
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_49
+  - first:
+      213: -4299919993269965029
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_50
+  - first:
+      213: 5013818191255224687
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_51
+  - first:
+      213: 5207242814011597552
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_52
+  - first:
+      213: -8229305343819189336
+    second: Mossy Mine Ruins Tileset-Photoroom (1)_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 858
+        width: 171
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bc3e6d0184e9ec0800000000000000
+      internalID: -3558327418414183611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 858
+        width: 151
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93622191d2dae44a0800000000000000
+      internalID: -6607153194100185543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_2
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 858
+        width: 151
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b41a8a9de7982e80800000000000000
+      internalID: -8203139674499574608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_3
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 858
+        width: 149
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efe8fd70586c9e70800000000000000
+      internalID: 9123281640065920996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_4
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 858
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91940d7d354057a50800000000000000
+      internalID: 6518120793838209305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_5
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 858
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246ad0e2f5c17d650800000000000000
+      internalID: 6257501402374710850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_6
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 858
+        width: 149
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be57df9ec66dc820800000000000000
+      internalID: 2940119169373789877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_7
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 858
+        width: 149
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd3b8967b2182b50800000000000000
+      internalID: 6568520635478916534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_8
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 858
+        width: 156
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a52dee1f1ba24390800000000000000
+      internalID: -7835512251520047704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_9
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 690
+        width: 152
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae2ff5e8fd4e0830800000000000000
+      internalID: 4039251647203847854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_10
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 690
+        width: 151
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7cdf2fae356c390800000000000000
+      internalID: -7798453436181264438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_11
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 690
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c54bd45f63b8c90800000000000000
+      internalID: -7166573954831459307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_12
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 690
+        width: 148
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3050286234cc86910800000000000000
+      internalID: 1830937837307036931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_13
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 690
+        width: 149
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b69f7f5b557cf600800000000000000
+      internalID: 503406293663323824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_14
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 689
+        width: 150
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa395cd0b68755900800000000000000
+      internalID: 672576120549643178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_15
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 689
+        width: 149
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfdd6c6767ea01e0800000000000000
+      internalID: -2230716234021871693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_16
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 689
+        width: 149
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0ea3b4f0149fad0800000000000000
+      internalID: -2668029770297843511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_17
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 690
+        width: 138
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ce3469515584970800000000000000
+      internalID: 8739328628116155449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_18
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 524
+        width: 152
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018ec2058d3a94c70800000000000000
+      internalID: 8955869483456325648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_19
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 524
+        width: 151
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dc1c806900b5f70800000000000000
+      internalID: 9176929310089530743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_20
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 524
+        width: 151
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45547ba12a9c93b20800000000000000
+      internalID: 3114742315373512020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_21
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 524
+        width: 148
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d898503a93cd310800000000000000
+      internalID: 1431082153932328217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_22
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 524
+        width: 150
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a484088d93b76e1e0800000000000000
+      internalID: -2168910682156677046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_23
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 524
+        width: 150
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdb102c3444a2b70800000000000000
+      internalID: 8874981073495375298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_24
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 524
+        width: 149
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cdff9bcec11f0c0800000000000000
+      internalID: -4543818745981707169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_25
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 524
+        width: 149
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae75b02d73e7f390800000000000000
+      internalID: -7784503304327430493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_26
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 524
+        width: 138
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57afddde9cc79e540800000000000000
+      internalID: 5037694864911628917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_27
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 359
+        width: 151
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4d3499a32ef2e00800000000000000
+      internalID: 1022284381743731880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_28
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 359
+        width: 150
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc41ff8c80da3800800000000000000
+      internalID: 593015603081596087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_29
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 359
+        width: 149
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744f7d25f5f709e90800000000000000
+      internalID: -7020971771682098105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_30
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 359
+        width: 147
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f9c2aa8c3416ac0800000000000000
+      internalID: -3863732476179603655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_31
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 359
+        width: 150
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca737dffcb7d4ba0800000000000000
+      internalID: -6103085786776503613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_32
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 359
+        width: 150
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e375e47e35c134580800000000000000
+      internalID: -8844194096536987842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_33
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 359
+        width: 148
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be39b8039b3b6ef20800000000000000
+      internalID: 3451643772390839275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_34
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 359
+        width: 149
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09109e0adb1a8d80800000000000000
+      internalID: -8247749144214497010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_35
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 359
+        width: 138
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fda0a27f55f4d9a0800000000000000
+      internalID: -6209068195943240204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_36
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 195
+        width: 151
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f9d1eb767d368e0800000000000000
+      internalID: -1701279393644699835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_37
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 195
+        width: 150
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a68cad553826b0a0800000000000000
+      internalID: -6866256372209776989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_38
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 195
+        width: 150
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bad570e333c82790800000000000000
+      internalID: -7554573747337438539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_39
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 195
+        width: 149
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701120f54c31f92a0800000000000000
+      internalID: -6728637584139742969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_40
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 195
+        width: 150
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60890307f75ec6b0800000000000000
+      internalID: -5274181395184779156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_41
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 195
+        width: 150
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e204e1e9feafcd20800000000000000
+      internalID: 3301049440145769189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_42
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 195
+        width: 147
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936e60eaf79796410800000000000000
+      internalID: 1470840342600672825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_43
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 195
+        width: 149
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d75f86e959b4a20800000000000000
+      internalID: 3047694080444562692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_44
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 195
+        width: 138
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48173847649567950800000000000000
+      internalID: 6446438075764797828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 171
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596e21e82a5109e80800000000000000
+      internalID: -8174009535764961643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_46
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 25
+        width: 151
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cbbb7b84b469a90800000000000000
+      internalID: -7307570569669788599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_47
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 25
+        width: 151
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b50bdb325bccc880800000000000000
+      internalID: -8589266835250412106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_48
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 25
+        width: 149
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434f3622cb930eff0800000000000000
+      internalID: -8943719061130188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_49
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 25
+        width: 150
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a54a91a17601e40800000000000000
+      internalID: 5625109296382761600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_50
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 25
+        width: 150
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f2b8e4c8d9354c0800000000000000
+      internalID: -4299919993269965029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_51
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 25
+        width: 149
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61c822a419a49540800000000000000
+      internalID: 5013818191255224687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_52
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 25
+        width: 149
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2ed5c00c7d34840800000000000000
+      internalID: 5207242814011597552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mossy Mine Ruins Tileset-Photoroom (1)_53
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 0
+        width: 156
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3fe69f362abcd80800000000000000
+      internalID: -8229305343819189336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mossy Mine Ruins Tileset-Photoroom (1)_0: -3558327418414183611
+      Mossy Mine Ruins Tileset-Photoroom (1)_1: -6607153194100185543
+      Mossy Mine Ruins Tileset-Photoroom (1)_10: -7798453436181264438
+      Mossy Mine Ruins Tileset-Photoroom (1)_11: -7166573954831459307
+      Mossy Mine Ruins Tileset-Photoroom (1)_12: 1830937837307036931
+      Mossy Mine Ruins Tileset-Photoroom (1)_13: 503406293663323824
+      Mossy Mine Ruins Tileset-Photoroom (1)_14: 672576120549643178
+      Mossy Mine Ruins Tileset-Photoroom (1)_15: -2230716234021871693
+      Mossy Mine Ruins Tileset-Photoroom (1)_16: -2668029770297843511
+      Mossy Mine Ruins Tileset-Photoroom (1)_17: 8739328628116155449
+      Mossy Mine Ruins Tileset-Photoroom (1)_18: 8955869483456325648
+      Mossy Mine Ruins Tileset-Photoroom (1)_19: 9176929310089530743
+      Mossy Mine Ruins Tileset-Photoroom (1)_2: -8203139674499574608
+      Mossy Mine Ruins Tileset-Photoroom (1)_20: 3114742315373512020
+      Mossy Mine Ruins Tileset-Photoroom (1)_21: 1431082153932328217
+      Mossy Mine Ruins Tileset-Photoroom (1)_22: -2168910682156677046
+      Mossy Mine Ruins Tileset-Photoroom (1)_23: 8874981073495375298
+      Mossy Mine Ruins Tileset-Photoroom (1)_24: -4543818745981707169
+      Mossy Mine Ruins Tileset-Photoroom (1)_25: -7784503304327430493
+      Mossy Mine Ruins Tileset-Photoroom (1)_26: 5037694864911628917
+      Mossy Mine Ruins Tileset-Photoroom (1)_27: 1022284381743731880
+      Mossy Mine Ruins Tileset-Photoroom (1)_28: 593015603081596087
+      Mossy Mine Ruins Tileset-Photoroom (1)_29: -7020971771682098105
+      Mossy Mine Ruins Tileset-Photoroom (1)_3: 9123281640065920996
+      Mossy Mine Ruins Tileset-Photoroom (1)_30: -3863732476179603655
+      Mossy Mine Ruins Tileset-Photoroom (1)_31: -6103085786776503613
+      Mossy Mine Ruins Tileset-Photoroom (1)_32: -8844194096536987842
+      Mossy Mine Ruins Tileset-Photoroom (1)_33: 3451643772390839275
+      Mossy Mine Ruins Tileset-Photoroom (1)_34: -8247749144214497010
+      Mossy Mine Ruins Tileset-Photoroom (1)_35: -6209068195943240204
+      Mossy Mine Ruins Tileset-Photoroom (1)_36: -1701279393644699835
+      Mossy Mine Ruins Tileset-Photoroom (1)_37: -6866256372209776989
+      Mossy Mine Ruins Tileset-Photoroom (1)_38: -7554573747337438539
+      Mossy Mine Ruins Tileset-Photoroom (1)_39: -6728637584139742969
+      Mossy Mine Ruins Tileset-Photoroom (1)_4: 6518120793838209305
+      Mossy Mine Ruins Tileset-Photoroom (1)_40: -5274181395184779156
+      Mossy Mine Ruins Tileset-Photoroom (1)_41: 3301049440145769189
+      Mossy Mine Ruins Tileset-Photoroom (1)_42: 1470840342600672825
+      Mossy Mine Ruins Tileset-Photoroom (1)_43: 3047694080444562692
+      Mossy Mine Ruins Tileset-Photoroom (1)_44: 6446438075764797828
+      Mossy Mine Ruins Tileset-Photoroom (1)_45: -8174009535764961643
+      Mossy Mine Ruins Tileset-Photoroom (1)_46: -7307570569669788599
+      Mossy Mine Ruins Tileset-Photoroom (1)_47: -8589266835250412106
+      Mossy Mine Ruins Tileset-Photoroom (1)_48: -8943719061130188
+      Mossy Mine Ruins Tileset-Photoroom (1)_49: 5625109296382761600
+      Mossy Mine Ruins Tileset-Photoroom (1)_5: 6257501402374710850
+      Mossy Mine Ruins Tileset-Photoroom (1)_50: -4299919993269965029
+      Mossy Mine Ruins Tileset-Photoroom (1)_51: 5013818191255224687
+      Mossy Mine Ruins Tileset-Photoroom (1)_52: 5207242814011597552
+      Mossy Mine Ruins Tileset-Photoroom (1)_53: -8229305343819189336
+      Mossy Mine Ruins Tileset-Photoroom (1)_6: 2940119169373789877
+      Mossy Mine Ruins Tileset-Photoroom (1)_7: 6568520635478916534
+      Mossy Mine Ruins Tileset-Photoroom (1)_8: -7835512251520047704
+      Mossy Mine Ruins Tileset-Photoroom (1)_9: 4039251647203847854
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
